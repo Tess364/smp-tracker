@@ -1,0 +1,1 @@
+Thank you Lord for your wisdom
