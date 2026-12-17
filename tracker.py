@@ -6,3 +6,10 @@ else:
 
 def assess_day(steps, goal=10000):
     return steps >= goal
+
+def predict_step_goal(steps, goal=10000):
+    if steps >= goal:
+        return "Goal achieved"
+    else:
+        return "Goal not achieved"
+    
